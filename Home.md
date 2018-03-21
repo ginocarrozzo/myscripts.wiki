@@ -1,5 +1,4 @@
-Welcome to the myscripts wiki!
-# Project Title
+# myscripts wiki
 
 One Paragraph of project description goes here
 
